@@ -1,8 +1,8 @@
 ---
-title: YOUR NAME
+title: REHAM RABEA
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm REHAM RABEA 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
@@ -11,7 +11,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
 
----
+---rehamrabeaahmed.raba@bahcesehir.edu.tr
 
 ## 🧱 CMP2003 Labs
 
@@ -50,6 +50,6 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ---
 
-## 💡 My favorite lab
+## 💡MY favorite lab 05
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+I liked Lab 5 (Linked List) the most. Using pointers was hard, but I learned how to connect nodes.
